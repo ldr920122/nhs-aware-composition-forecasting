@@ -42,7 +42,11 @@ FORBIDDEN_TEXT = (
 
 def main() -> int:
     errors: list[str] = []
-    files = sorted(path for path in ROOT.rglob("*") if path.is_file())
+    files = sorted(
+        path
+        for path in ROOT.rglob("*")
+        if path.is_file() and ".git" not in path.relative_to(ROOT).parts
+    )
 
     for path in files:
         rel = path.relative_to(ROOT).as_posix()
