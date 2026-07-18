@@ -5,6 +5,7 @@ This repository contains the author-created analysis code and reproducibility do
 **Creators:** Dongrui Liu and Xiaohua Sun  
 **Software version:** 1.0.0
 **Repository:** https://github.com/ldr920122/nhs-aware-composition-forecasting
+**Archived release:** https://doi.org/10.5281/zenodo.21431583
 
 ## Study question
 
@@ -64,4 +65,4 @@ Contains public sector information from NHS Business Services Authority Secondar
 
 ## Version status
 
-Version 1.0.0 is the citable public software release. A Zenodo DOI will be added after the GitHub release has been archived successfully.
+Version 1.0.0 is the citable public software release and is archived at [Zenodo](https://doi.org/10.5281/zenodo.21431583). Use the version-specific DOI `10.5281/zenodo.21431583` when citing the exact software snapshot used for this study.
