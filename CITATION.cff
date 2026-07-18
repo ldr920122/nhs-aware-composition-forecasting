@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived software release and the associated article when available."
+type: software
+title: "NHS UK-AWaRe composition forecasting: publication-lag-aligned analysis code"
+version: 1.0.0
+date-released: 2026-07-19
+license: MIT
+repository-code: "https://github.com/ldr920122/nhs-aware-composition-forecasting"
+authors:
+  - family-names: Liu
+    given-names: Dongrui
+    affiliation: "Department of Pharmacy, The Affiliated Taizhou People's Hospital of Nanjing Medical University, Taizhou, Jiangsu, China"
+  - family-names: Sun
+    given-names: Xiaohua
+    affiliation: "Department of General Practice, The Affiliated Taizhou People's Hospital of Nanjing Medical University, Taizhou, Jiangsu, China"
+keywords:
+  - antimicrobial stewardship
+  - UK-AWaRe
+  - pharmacy stock-control data
+  - forecasting
+  - NHS Trust
+abstract: >-
+  Author-created analysis code and reproducibility documentation for a
+  publication-lag-aligned revised-data backtest of UK-AWaRe Watch+Reserve
+  composition across English Acute NHS Trusts. The release deliberately
+  excludes third-party raw and processed Trust-month data.
